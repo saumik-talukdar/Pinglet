@@ -3,6 +3,10 @@ target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+!**/src/main/resources/
+
+# Security keys
+src/main/resources/keys/*.pem
 
 ### STS ###
 .apt_generated
